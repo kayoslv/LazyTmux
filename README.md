@@ -84,6 +84,17 @@ Pronto! Agora você pode chamar os comandos do **LazyTmux** de qualquer lugar do
 
 ---
 
+## Créditos
+
+---
+
+## Créditos e Agradecimentos
+
+Este projeto funciona como uma camada de simplificação em cima de ferramentas incríveis criadas pela comunidade open-source:
+
+* **[tmux](https://github.com/tmux/tmux.git)** — O multiplexador de terminais que torna tudo isso possível.
+* **[tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect.git)** (criado por [Bruno Sutic](https://github.com/bruno-)) — O plugin responsável por persistir e restaurar sessões, layouts e conteúdos das telas.
+
 ## Licença
 
 Distribuído sob a licença **MIT**. Veja o arquivo `LICENSE` para mais detalhes.
