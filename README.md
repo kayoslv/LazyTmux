@@ -86,10 +86,6 @@ Pronto! Agora você pode chamar os comandos do **LazyTmux** de qualquer lugar do
 
 ## Créditos
 
----
-
-## Créditos e Agradecimentos
-
 Este projeto funciona como uma camada de simplificação em cima de ferramentas incríveis criadas pela comunidade open-source:
 
 * **[tmux](https://github.com/tmux/tmux.git)** — O multiplexador de terminais que torna tudo isso possível.
